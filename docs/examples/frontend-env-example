@@ -1,0 +1,89 @@
+# Frontend Environment Configuration
+# =================================
+# Copy this file to frontend/.env and customize for your environment
+#
+# IMPORTANT: Never commit .env files to version control!
+# This is .env.example for reference only.
+
+# API Configuration
+# -----------------
+# Backend API base URL
+# Development: http://localhost:5000/api
+# Production: https://api.yourdomain.com/api
+VITE_API_BASE_URL=http://localhost:5000/api
+
+# Application Settings
+# --------------------
+# Application title shown in browser
+VITE_APP_TITLE=License Management System
+
+# Maximum file upload size in bytes (default: 1MB)
+VITE_MAX_FILE_SIZE=1048576
+
+# License status polling interval in milliseconds (default: 30 seconds)
+VITE_POLLING_INTERVAL=30000
+
+# UI Configuration
+# ----------------
+# Show debug information in UI
+VITE_DEBUG_MODE=false
+
+# Theme (light/dark)
+VITE_THEME=light
+
+# Date format (for displaying expiry dates)
+# Options: 'YYYY-MM-DD', 'MM/DD/YYYY', 'DD/MM/YYYY'
+VITE_DATE_FORMAT=YYYY-MM-DD
+
+# Feature Flags
+# -------------
+# Enable automatic license status refresh
+VITE_ENABLE_AUTO_REFRESH=true
+
+# Enable browser notifications for license expiry warnings
+VITE_ENABLE_NOTIFICATIONS=true
+
+# Show detailed error messages
+VITE_SHOW_DETAILED_ERRORS=true
+
+# Security
+# --------
+# API timeout in milliseconds
+VITE_API_TIMEOUT=30000
+
+# Enable HTTPS-only mode (redirect HTTP to HTTPS)
+VITE_FORCE_HTTPS=false
+
+# Advanced Settings
+# -----------------
+# Log level (debug, info, warn, error)
+VITE_LOG_LEVEL=info
+
+# Retry failed API requests
+VITE_API_RETRY_COUNT=3
+
+# Retry delay in milliseconds
+VITE_API_RETRY_DELAY=1000
+
+# Analytics (optional)
+# --------------------
+# VITE_ANALYTICS_ID=your-analytics-id
+
+# Example configurations for different environments:
+# ==================================================
+
+# Development:
+# VITE_API_BASE_URL=http://localhost:5000/api
+# VITE_DEBUG_MODE=true
+# VITE_LOG_LEVEL=debug
+
+# Staging:
+# VITE_API_BASE_URL=https://staging-api.yourdomain.com/api
+# VITE_DEBUG_MODE=true
+# VITE_LOG_LEVEL=info
+
+# Production:
+# VITE_API_BASE_URL=https://api.yourdomain.com/api
+# VITE_DEBUG_MODE=false
+# VITE_LOG_LEVEL=warn
+# VITE_FORCE_HTTPS=true

@@ -2,3 +2,49 @@
 *.pyc
 /web/config.py
 /web/venv/
+
+# Licensing System - Sensitive Files
+# Private keys must NEVER be committed
+**/private.pem
+**/private_encrypted.pem
+
+# License files and validation state
+**/license.dat
+**/last_check.json
+
+# Backend
+backend/venv/
+backend/env/
+backend/__pycache__/
+backend/*.py[cod]
+backend/.env
+backend/.env.local
+backend/data/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# Tools
+tools/keys/private.pem
+tools/*.dat
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
